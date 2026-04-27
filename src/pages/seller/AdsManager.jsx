@@ -24,7 +24,7 @@ export default function AdsManager() {
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div>
               <h1 className="text-xl md:text-2xl font-bold text-gray-800">Ads Manager</h1>
-              <p className="text-xs md:text-sm text-gray-500 mt-1">Boost your products and store visibility on Udyom</p>
+              <p className="text-xs md:text-sm text-gray-500 mt-1">Boost your products and store visibility on UDDOM</p>
             </div>
             <button className="bg-[#ff5722] text-white px-6 py-2.5 rounded-lg font-bold text-sm shadow-md hover:bg-[#e64a19] transition flex items-center justify-center gap-2">
               <span>+</span> Create New Campaign
@@ -34,7 +34,7 @@ export default function AdsManager() {
       </div>
 
       <div className="container mx-auto px-4 mt-8">
-        
+
         {/* 2. Quick Stats Grid */}
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
           {stats.map((stat, idx) => (
@@ -53,9 +53,8 @@ export default function AdsManager() {
               <button
                 key={tab}
                 onClick={() => setActiveTab(tab)}
-                className={`px-6 py-4 text-xs md:text-sm font-bold transition-all ${
-                  activeTab === tab ? 'text-[#ff5722] border-b-2 border-[#ff5722]' : 'text-gray-400'
-                }`}
+                className={`px-6 py-4 text-xs md:text-sm font-bold transition-all ${activeTab === tab ? 'text-[#ff5722] border-b-2 border-[#ff5722]' : 'text-gray-400'
+                  }`}
               >
                 {tab}
               </button>
@@ -84,10 +83,9 @@ export default function AdsManager() {
                         <p className="text-[10px] text-gray-400">ID: #CAM-00{camp.id}</p>
                       </td>
                       <td className="py-4 px-2">
-                        <span className={`text-[9px] md:text-[11px] font-bold px-2 py-0.5 rounded-full ${
-                          camp.status === 'Active' ? 'bg-green-100 text-green-700' : 
-                          camp.status === 'Paused' ? 'bg-orange-100 text-orange-700' : 'bg-gray-100 text-gray-600'
-                        }`}>
+                        <span className={`text-[9px] md:text-[11px] font-bold px-2 py-0.5 rounded-full ${camp.status === 'Active' ? 'bg-green-100 text-green-700' :
+                            camp.status === 'Paused' ? 'bg-orange-100 text-orange-700' : 'bg-gray-100 text-gray-600'
+                          }`}>
                           {camp.status}
                         </span>
                       </td>
@@ -110,7 +108,7 @@ export default function AdsManager() {
         {/* 4. Help Section for Sellers */}
         <div className="mt-8 bg-gray-900 rounded-2xl p-6 md:p-10 text-white relative overflow-hidden">
           <div className="relative z-10">
-            <h2 className="text-xl md:text-2xl font-bold mb-2">Grow Your Sales with Udyom Ads</h2>
+            <h2 className="text-xl md:text-2xl font-bold mb-2">Grow Your Sales with UDDOM Ads</h2>
             <p className="text-xs md:text-sm text-gray-400 max-w-lg mb-6">
               Promoted products receive 3x more clicks and 2x more wholesale inquiries. Set your budget and only pay when customers click.
             </p>

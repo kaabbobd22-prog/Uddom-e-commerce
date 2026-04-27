@@ -9,7 +9,7 @@ export default function Checkout() {
   // Mock Addresses
   const addresses = [
     { id: 1, type: 'Home', name: 'Zayed Khan', phone: '+880 1711-223344', address: 'Flat 4B, House 12, Road 5, Dhanmondi, Dhaka' },
-    { id: 2, type: 'Office', name: 'Zayed Khan', phone: '+880 1822-334455', address: 'Udyom HQ, Level 8, Banani, Dhaka' }
+    { id: 2, type: 'Office', name: 'Zayed Khan', phone: '+880 1822-334455', address: 'UDDOM HQ, Level 8, Banani, Dhaka' }
   ];
 
   // Mock Order Summary (Grouped by Seller for shipping calculation)
@@ -27,7 +27,7 @@ export default function Checkout() {
 
   return (
     <div className="bg-gray-50 min-h-screen pb-12">
-      
+
       {/* Checkout Header Progress */}
       <div className="bg-white border-b border-gray-200 py-4 mb-6 md:mb-8">
         <div className="container mx-auto px-4 flex items-center justify-center">
@@ -45,15 +45,15 @@ export default function Checkout() {
         <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">Secure Checkout</h1>
 
         <div className="flex flex-col lg:flex-row gap-6 lg:gap-8">
-          
+
           {/* 1. Left Column: Forms & Details */}
           <div className="w-full lg:w-2/3 space-y-6">
-            
+
             {/* Account Info */}
             <div className="bg-white p-4 md:p-6 rounded-xl shadow-sm border border-gray-100">
               <div className="flex justify-between items-center mb-4">
                 <h2 className="text-base md:text-lg font-bold text-gray-800 flex items-center gap-2">
-                  <span className="bg-gray-900 text-white w-6 h-6 rounded-full flex items-center justify-center text-xs">1</span> 
+                  <span className="bg-gray-900 text-white w-6 h-6 rounded-full flex items-center justify-center text-xs">1</span>
                   Contact Information
                 </h2>
                 <span className="text-xs text-green-600 font-medium">✓ Logged in</span>
@@ -67,13 +67,13 @@ export default function Checkout() {
             {/* Shipping Address */}
             <div className="bg-white p-4 md:p-6 rounded-xl shadow-sm border border-gray-100">
               <h2 className="text-base md:text-lg font-bold text-gray-800 flex items-center gap-2 mb-4">
-                <span className="bg-gray-900 text-white w-6 h-6 rounded-full flex items-center justify-center text-xs">2</span> 
+                <span className="bg-gray-900 text-white w-6 h-6 rounded-full flex items-center justify-center text-xs">2</span>
                 Shipping Address
               </h2>
-              
+
               <div className="pl-0 md:pl-8 grid grid-cols-1 md:grid-cols-2 gap-4">
                 {addresses.map((addr) => (
-                  <div 
+                  <div
                     key={addr.id}
                     onClick={() => setSelectedAddress(addr.id)}
                     className={`border rounded-lg p-4 cursor-pointer transition relative ${selectedAddress === addr.id ? 'border-[#ff5722] bg-orange-50' : 'border-gray-200 hover:border-orange-200'}`}
@@ -101,9 +101,9 @@ export default function Checkout() {
             {/* B2B / Corporate Billing Setup */}
             <div className="bg-white p-4 md:p-6 rounded-xl shadow-sm border border-gray-100">
               <label className="flex items-center gap-3 cursor-pointer">
-                <input 
-                  type="checkbox" 
-                  checked={isB2B} 
+                <input
+                  type="checkbox"
+                  checked={isB2B}
                   onChange={() => setIsB2B(!isB2B)}
                   className="w-4 h-4 accent-[#ff5722]"
                 />
@@ -117,7 +117,7 @@ export default function Checkout() {
                 <div className="mt-4 pt-4 border-t border-gray-100 grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div>
                     <label className="block text-xs font-semibold text-gray-700 mb-1">Company Name <span className="text-red-500">*</span></label>
-                    <input type="text" className="w-full border border-gray-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:border-[#ff5722]" placeholder="e.g. Udyom Enterprise Ltd." />
+                    <input type="text" className="w-full border border-gray-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:border-[#ff5722]" placeholder="e.g. UDDOM Enterprise Ltd." />
                   </div>
                   <div>
                     <label className="block text-xs font-semibold text-gray-700 mb-1">VAT BIN / Trade License <span className="text-red-500">*</span></label>
@@ -134,10 +134,10 @@ export default function Checkout() {
             {/* Payment Methods */}
             <div className="bg-white p-4 md:p-6 rounded-xl shadow-sm border border-gray-100">
               <h2 className="text-base md:text-lg font-bold text-gray-800 flex items-center gap-2 mb-4">
-                <span className="bg-gray-900 text-white w-6 h-6 rounded-full flex items-center justify-center text-xs">3</span> 
+                <span className="bg-gray-900 text-white w-6 h-6 rounded-full flex items-center justify-center text-xs">3</span>
                 Payment Method
               </h2>
-              
+
               <div className="pl-0 md:pl-8 space-y-3">
                 {/* Cash on Delivery */}
                 <label className={`flex items-center gap-3 p-3 md:p-4 border rounded-lg cursor-pointer transition ${paymentMethod === 'cod' ? 'border-[#ff5722] bg-orange-50' : 'border-gray-200 hover:border-orange-200'}`}>
@@ -190,7 +190,7 @@ export default function Checkout() {
           <div className="w-full lg:w-1/3">
             <div className="bg-white p-4 md:p-6 rounded-xl shadow-sm border border-gray-100 sticky top-32">
               <h2 className="text-base md:text-lg font-bold text-gray-800 mb-4 border-b border-gray-100 pb-3">Review Order</h2>
-              
+
               {/* Seller wise shipment breakdown */}
               <div className="mb-4 space-y-3">
                 <h3 className="text-xs font-bold text-gray-500 uppercase tracking-wider">Shipments</h3>
@@ -230,7 +230,7 @@ export default function Checkout() {
               </button>
 
               <p className="text-center text-[10px] md:text-xs text-gray-500 px-4">
-                By placing your order, you agree to Udyom's <a href="#" className="text-blue-500 hover:underline">Terms of Service</a> and <a href="#" className="text-blue-500 hover:underline">Privacy Policy</a>.
+                By placing your order, you agree to UDDOM's <a href="#" className="text-blue-500 hover:underline">Terms of Service</a> and <a href="#" className="text-blue-500 hover:underline">Privacy Policy</a>.
               </p>
             </div>
           </div>

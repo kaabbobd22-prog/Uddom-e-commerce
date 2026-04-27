@@ -7,10 +7,10 @@ export default function Login() {
   return (
     <div className="bg-gray-50 min-h-screen flex items-center justify-center p-4">
       <div className="max-w-md w-full bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
-        
+
         {/* Banner Section */}
         <div className="bg-[#ff5722] p-6 text-center text-white relative overflow-hidden">
-          <h1 className="text-2xl font-bold relative z-10">Welcome to Udyom</h1>
+          <h1 className="text-2xl font-bold relative z-10">Welcome to UDDOM</h1>
           <p className="text-xs opacity-90 relative z-10 mt-1">Retail & Wholesale Marketplace</p>
           <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-white/10 rounded-full"></div>
         </div>
@@ -19,7 +19,7 @@ export default function Login() {
           {/* Toggle Login Method */}
           <div className="flex justify-between items-center mb-6">
             <h2 className="text-lg font-bold text-gray-800">Login</h2>
-            <button 
+            <button
               onClick={() => setUseEmail(!useEmail)}
               className="text-[#ff5722] text-xs font-semibold hover:underline"
             >
@@ -32,9 +32,9 @@ export default function Login() {
               // Email Login
               <div>
                 <label className="block text-xs font-bold text-gray-700 uppercase mb-1.5">Email Address</label>
-                <input 
-                  type="email" 
-                  className="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#ff5722] bg-gray-50" 
+                <input
+                  type="email"
+                  className="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#ff5722] bg-gray-50"
                   placeholder="e.g. irfan@example.com"
                 />
               </div>
@@ -46,9 +46,9 @@ export default function Login() {
                   <span className="inline-flex items-center px-3 rounded-l-lg border border-r-0 border-gray-200 bg-gray-100 text-gray-500 text-sm">
                     +880
                   </span>
-                  <input 
-                    type="tel" 
-                    className="w-full border border-gray-200 rounded-r-lg px-4 py-3 text-sm focus:outline-none focus:border-[#ff5722] bg-gray-50" 
+                  <input
+                    type="tel"
+                    className="w-full border border-gray-200 rounded-r-lg px-4 py-3 text-sm focus:outline-none focus:border-[#ff5722] bg-gray-50"
                     placeholder="1XXXXXXXXX"
                   />
                 </div>
@@ -60,15 +60,15 @@ export default function Login() {
                 <label className="block text-xs font-bold text-gray-700 uppercase">Password</label>
                 {useEmail && <Link to="#" className="text-[10px] text-gray-400 hover:text-[#ff5722]">Forgot Password?</Link>}
               </div>
-              <input 
-                type="password" 
-                className="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#ff5722] bg-gray-50" 
+              <input
+                type="password"
+                className="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#ff5722] bg-gray-50"
                 placeholder="••••••••"
               />
             </div>
 
-            <button 
-              type="submit" 
+            <button
+              type="submit"
               className="w-full bg-[#ff5722] hover:bg-[#e64a19] text-white py-3 rounded-lg font-bold text-sm transition shadow-sm"
             >
               {useEmail ? 'Login' : 'Send OTP / Login'}
@@ -101,11 +101,11 @@ export default function Login() {
             Don't have an account? <Link to="/register" className="text-[#ff5722] font-bold hover:underline">Register Now</Link>
           </p>
         </div>
-        
+
         {/* Ad Strip Bottom */}
         <div className="bg-gray-50 p-4 border-t border-gray-100 flex items-center justify-between">
-           <p className="text-[9px] text-gray-400 italic">Want to sell bulk? <Link to="/seller/register" className="text-blue-500 font-bold">Join as Seller</Link></p>
-           <span className="text-[8px] bg-white px-1 border rounded text-gray-300">Sponsored</span>
+          <p className="text-[9px] text-gray-400 italic">Want to sell bulk? <Link to="/seller/register" className="text-blue-500 font-bold">Join as Seller</Link></p>
+          <span className="text-[8px] bg-white px-1 border rounded text-gray-300">Sponsored</span>
         </div>
       </div>
     </div>

@@ -23,24 +23,24 @@ export default function Grocery() {
 
   return (
     <div className="bg-white min-h-screen pb-12">
-      
+
       {/* 1. Grocery Header Section */}
       <section className="bg-green-600 text-white py-6 md:py-10 px-4">
         <div className="container mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="text-center md:text-left">
             <h1 className="text-2xl md:text-4xl font-black mb-2 uppercase italic tracking-tighter">
-              Udyom Grocery Store 🥦
+              UDDOM Grocery Store 🥦
             </h1>
             <p className="text-xs md:text-sm font-medium opacity-90 max-w-md">
               Fresh items delivered within 2 hours. Best wholesale prices for your daily pantry needs.
             </p>
           </div>
           <div className="bg-white/20 backdrop-blur-md rounded-lg p-3 border border-white/30 flex items-center gap-3">
-             <span className="text-2xl">🚚</span>
-             <div>
-                <p className="text-[10px] md:text-xs font-bold uppercase tracking-widest">Express Delivery</p>
-                <p className="text-[9px] md:text-[11px] opacity-80 italic">Available in Mohakhali, Dhaka</p>
-             </div>
+            <span className="text-2xl">🚚</span>
+            <div>
+              <p className="text-[10px] md:text-xs font-bold uppercase tracking-widest">Express Delivery</p>
+              <p className="text-[9px] md:text-[11px] opacity-80 italic">Available in Mohakhali, Dhaka</p>
+            </div>
           </div>
         </div>
       </section>
@@ -60,9 +60,9 @@ export default function Grocery() {
       {/* 3. Grocery Ad Slot (Realistic Banner) */}
       <section className="container mx-auto px-4 py-2">
         <div className="relative w-full h-20 md:h-32 rounded-xl overflow-hidden shadow-sm border border-green-100">
-          <img 
-            src="https://placehold.co/1200x200/f0fdf4/166534?text=Bundle+Offer:+Save+৳200+on+Monthly+Pantry+Pack" 
-            alt="Grocery Offer" 
+          <img
+            src="https://placehold.co/1200x200/f0fdf4/166534?text=Bundle+Offer:+Save+৳200+on+Monthly+Pantry+Pack"
+            alt="Grocery Offer"
             className="w-full h-full object-cover"
           />
           <div className="absolute bottom-2 right-2 bg-white/90 text-[8px] md:text-[10px] px-1.5 py-0.5 rounded border text-gray-500">Sponsored</div>
@@ -83,21 +83,21 @@ export default function Grocery() {
             return (
               <div key={product.id} className="contents">
                 {showInFeedAd && (
-                   <div className="col-span-full my-3">
-                      <div className="w-full h-16 md:h-24 bg-orange-50 border border-orange-100 rounded-lg flex items-center justify-between px-4 overflow-hidden relative">
-                         <div>
-                            <p className="text-[10px] md:text-sm font-bold text-orange-800">Premium Tea Brand Sale</p>
-                            <p className="text-[8px] md:text-xs text-orange-600">Buy 2 Get 1 Free Today!</p>
-                         </div>
-                         <button className="bg-orange-500 text-white text-[8px] md:text-xs px-3 py-1.5 rounded-md font-bold">Shop Now</button>
-                         <div className="absolute top-0 right-0 bg-white text-gray-400 text-[7px] px-1 rounded-bl">Ad</div>
+                  <div className="col-span-full my-3">
+                    <div className="w-full h-16 md:h-24 bg-orange-50 border border-orange-100 rounded-lg flex items-center justify-between px-4 overflow-hidden relative">
+                      <div>
+                        <p className="text-[10px] md:text-sm font-bold text-orange-800">Premium Tea Brand Sale</p>
+                        <p className="text-[8px] md:text-xs text-orange-600">Buy 2 Get 1 Free Today!</p>
                       </div>
-                   </div>
+                      <button className="bg-orange-500 text-white text-[8px] md:text-xs px-3 py-1.5 rounded-md font-bold">Shop Now</button>
+                      <div className="absolute top-0 right-0 bg-white text-gray-400 text-[7px] px-1 rounded-bl">Ad</div>
+                    </div>
+                  </div>
                 )}
 
                 {/* Grocery Product Card */}
                 <div className="bg-white rounded-lg shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition flex flex-col relative group">
-                  
+
                   {/* Fresh/Organic Tag */}
                   <div className="absolute top-1 left-1 z-10 bg-green-500 text-white text-[7px] md:text-[9px] font-bold px-1 py-0.5 rounded shadow-sm uppercase">
                     {product.tag}
@@ -112,7 +112,7 @@ export default function Grocery() {
                   <div className="p-1.5 md:p-3 flex flex-col flex-grow">
                     <h3 className="text-[9px] md:text-sm font-bold text-gray-800 line-clamp-2 leading-tight mb-1">{product.name}</h3>
                     <p className="text-[8px] md:text-xs text-gray-500 mb-2 font-medium">{product.weight}</p>
-                    
+
                     <div className="mt-auto">
                       <p className="text-gray-900 font-black text-xs md:text-lg leading-none mb-1">৳{product.price}</p>
                       <div className="bg-green-50 text-green-700 text-[7px] md:text-[10px] px-1 py-0.5 rounded font-bold inline-block border border-green-100">

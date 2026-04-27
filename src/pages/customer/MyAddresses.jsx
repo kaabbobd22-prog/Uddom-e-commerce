@@ -29,7 +29,7 @@ export default function MyAddresses() {
   return (
     <div className="bg-gray-50 min-h-screen pb-16 pt-6 md:pt-10">
       <div className="container mx-auto px-4 max-w-5xl">
-        
+
         {/* Page Header */}
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
           <div>
@@ -44,7 +44,7 @@ export default function MyAddresses() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
           {addresses.map((addr) => (
             <div key={addr.id} className={`bg-white rounded-xl p-5 border-2 transition shadow-sm relative overflow-hidden ${addr.isDefault ? 'border-[#ff5722]' : 'border-gray-100'}`}>
-              
+
               {/* Default Badge */}
               {addr.isDefault && (
                 <div className="absolute top-0 right-0 bg-[#ff5722] text-white text-[9px] font-bold px-3 py-1 rounded-bl-lg uppercase">
@@ -70,7 +70,7 @@ export default function MyAddresses() {
                 <div className="mt-auto pt-4 border-t border-gray-50 flex items-center gap-4">
                   <button className="text-xs font-bold text-gray-700 hover:text-[#ff5722] transition">Edit</button>
                   <span className="text-gray-200">|</span>
-                  <button 
+                  <button
                     onClick={() => removeAddress(addr.id)}
                     className="text-xs font-bold text-gray-400 hover:text-red-500 transition"
                   >
@@ -89,23 +89,23 @@ export default function MyAddresses() {
 
           {/* Empty/Add Placeholder */}
           <div className="border-2 border-dashed border-gray-200 rounded-xl p-8 flex flex-col items-center justify-center text-gray-400 hover:border-[#ff5722] hover:text-[#ff5722] transition cursor-pointer bg-white/50 group">
-             <div className="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center text-2xl mb-2 group-hover:bg-orange-50 transition">
-                +
-             </div>
-             <p className="text-xs font-bold uppercase tracking-wider">Add Another Address</p>
+            <div className="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center text-2xl mb-2 group-hover:bg-orange-50 transition">
+              +
+            </div>
+            <p className="text-xs font-bold uppercase tracking-wider">Add Another Address</p>
           </div>
         </div>
 
         {/* Sponsored Bottom Info Strip */}
         <div className="mt-12 bg-white p-4 rounded-xl border border-gray-100 flex items-center justify-between relative overflow-hidden">
-           <div className="flex items-center gap-3 relative z-10">
-              <span className="text-2xl">📦</span>
-              <p className="text-[10px] md:text-xs text-gray-600 font-medium italic">
-                Get free shipping on your first address order with <span className="text-[#ff5722] font-bold uppercase">Udyom Express</span>
-              </p>
-           </div>
-           <span className="text-[8px] text-gray-300 font-bold uppercase relative z-10">Sponsored</span>
-           <div className="absolute top-0 right-0 w-24 h-full bg-orange-50 -skew-x-12 translate-x-12"></div>
+          <div className="flex items-center gap-3 relative z-10">
+            <span className="text-2xl">📦</span>
+            <p className="text-[10px] md:text-xs text-gray-600 font-medium italic">
+              Get free shipping on your first address order with <span className="text-[#ff5722] font-bold uppercase">UDDOM Express</span>
+            </p>
+          </div>
+          <span className="text-[8px] text-gray-300 font-bold uppercase relative z-10">Sponsored</span>
+          <div className="absolute top-0 right-0 w-24 h-full bg-orange-50 -skew-x-12 translate-x-12"></div>
         </div>
 
       </div>

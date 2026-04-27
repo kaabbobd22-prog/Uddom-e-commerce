@@ -20,18 +20,17 @@ export default function AdminSettings() {
 
       <div className="container mx-auto px-6 mt-8 max-w-6xl">
         <div className="flex flex-col lg:flex-row gap-8">
-          
+
           {/* 2. Sidebar Navigation */}
           <div className="w-full lg:w-1/4 space-y-2">
             {['General', 'Commission & Fees', 'Payment Gateways', 'Security', 'Maintenance'].map((item) => (
               <button
                 key={item}
                 onClick={() => setActiveSection(item)}
-                className={`w-full text-left px-6 py-4 rounded-2xl text-xs font-black uppercase tracking-widest transition-all ${
-                  activeSection === item 
-                  ? 'bg-gray-900 text-white shadow-xl' 
-                  : 'bg-white text-gray-400 hover:bg-gray-50 border border-gray-100'
-                }`}
+                className={`w-full text-left px-6 py-4 rounded-2xl text-xs font-black uppercase tracking-widest transition-all ${activeSection === item
+                    ? 'bg-gray-900 text-white shadow-xl'
+                    : 'bg-white text-gray-400 hover:bg-gray-50 border border-gray-100'
+                  }`}
               >
                 {item}
               </button>
@@ -40,7 +39,7 @@ export default function AdminSettings() {
 
           {/* 3. Main Settings Content */}
           <div className="flex-1 space-y-6">
-            
+
             {/* Platform Rules Card */}
             <div className="bg-white p-8 rounded-[2.5rem] shadow-sm border border-gray-100">
               <h3 className="text-xs font-black text-gray-400 uppercase tracking-widest mb-8 flex items-center gap-2">
@@ -53,7 +52,7 @@ export default function AdminSettings() {
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div>
                       <label className="block text-[10px] font-black text-gray-400 uppercase tracking-widest mb-2">Marketplace Name</label>
-                      <input type="text" defaultValue="UDYOM" className="w-full bg-gray-50 border-2 border-gray-100 rounded-xl px-4 py-3 text-sm font-bold focus:border-[#ff5722] outline-none" />
+                      <input type="text" defaultValue="UDDOM" className="w-full bg-gray-50 border-2 border-gray-100 rounded-xl px-4 py-3 text-sm font-bold focus:border-[#ff5722] outline-none" />
                     </div>
                     <div>
                       <label className="block text-[10px] font-black text-gray-400 uppercase tracking-widest mb-2">Support Hotline</label>
@@ -100,7 +99,7 @@ export default function AdminSettings() {
                       <p className="text-[10px] text-gray-400">Force all admin accounts to use 2FA</p>
                     </div>
                     <div className="w-12 h-6 bg-green-500 rounded-full relative p-1 cursor-pointer">
-                       <div className="w-4 h-4 bg-white rounded-full absolute right-1 shadow-sm"></div>
+                      <div className="w-4 h-4 bg-white rounded-full absolute right-1 shadow-sm"></div>
                     </div>
                   </div>
                   <div className="flex items-center justify-between p-4 bg-gray-50 rounded-xl">
@@ -109,7 +108,7 @@ export default function AdminSettings() {
                       <p className="text-[10px] text-gray-400">Lock the platform for scheduled updates</p>
                     </div>
                     <div className="w-12 h-6 bg-gray-300 rounded-full relative p-1 cursor-pointer">
-                       <div className="w-4 h-4 bg-white rounded-full absolute left-1 shadow-sm"></div>
+                      <div className="w-4 h-4 bg-white rounded-full absolute left-1 shadow-sm"></div>
                     </div>
                   </div>
                 </div>
@@ -118,16 +117,16 @@ export default function AdminSettings() {
 
             {/* Admin Profile Quick Access */}
             <div className="bg-gray-900 rounded-[2.5rem] p-8 text-white relative overflow-hidden">
-               <div className="relative z-10 flex flex-col md:flex-row items-center gap-6">
-                  <div className="w-20 h-20 bg-[#ff5722] rounded-3xl flex items-center justify-center text-3xl font-black shadow-2xl">I</div>
-                  <div className="text-center md:text-left">
-                     <p className="text-[10px] font-black opacity-40 uppercase tracking-widest mb-1">Super Admin Account</p>
-                     <h4 className="text-xl font-bold">Mohammed Irfanul Islam</h4>
-                     <p className="text-xs text-gray-400 mt-1 italic">Last password change: 15 days ago</p>
-                  </div>
-                  <button className="md:ml-auto bg-white/10 border border-white/20 px-6 py-2 rounded-xl text-[10px] font-black uppercase tracking-widest hover:bg-white/20 transition">Edit Profile</button>
-               </div>
-               <div className="absolute -right-10 -bottom-10 w-40 h-40 bg-[#ff5722]/10 rounded-full blur-[50px]"></div>
+              <div className="relative z-10 flex flex-col md:flex-row items-center gap-6">
+                <div className="w-20 h-20 bg-[#ff5722] rounded-3xl flex items-center justify-center text-3xl font-black shadow-2xl">I</div>
+                <div className="text-center md:text-left">
+                  <p className="text-[10px] font-black opacity-40 uppercase tracking-widest mb-1">Super Admin Account</p>
+                  <h4 className="text-xl font-bold">Mohammed Irfanul Islam</h4>
+                  <p className="text-xs text-gray-400 mt-1 italic">Last password change: 15 days ago</p>
+                </div>
+                <button className="md:ml-auto bg-white/10 border border-white/20 px-6 py-2 rounded-xl text-[10px] font-black uppercase tracking-widest hover:bg-white/20 transition">Edit Profile</button>
+              </div>
+              <div className="absolute -right-10 -bottom-10 w-40 h-40 bg-[#ff5722]/10 rounded-full blur-[50px]"></div>
             </div>
           </div>
         </div>

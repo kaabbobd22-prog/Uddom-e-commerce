@@ -7,15 +7,15 @@ export default function SellerRegister() {
   return (
     <div className="bg-gray-50 min-h-screen flex items-center justify-center p-4">
       <div className="max-w-2xl w-full bg-white rounded-3xl shadow-xl overflow-hidden border border-gray-100">
-        
+
         <div className="flex flex-col md:flex-row">
           {/* Left Side: Brand/Info Section */}
           <div className="md:w-1/3 bg-gray-900 p-8 text-white flex flex-col justify-between relative overflow-hidden">
             <div className="relative z-10">
               <Link to="/" className="text-2xl font-black tracking-tighter">
-                UDYOM<span className="text-[#ff5722]">.</span>
+                UDDOM<span className="text-[#ff5722]">.</span>
               </Link>
-              <h2 className="text-xl font-bold mt-10 leading-tight">Grow your business with Udyom.</h2>
+              <h2 className="text-xl font-bold mt-10 leading-tight">Grow your business with UDDOM.</h2>
               <p className="text-xs text-gray-400 mt-4 leading-relaxed">
                 Join 12,000+ verified wholesalers and retailers across Bangladesh.
               </p>
@@ -85,14 +85,14 @@ export default function SellerRegister() {
                   <div>
                     <label className="block text-[10px] font-black text-gray-400 uppercase tracking-widest mb-1.5">NID Front Side (Photo)</label>
                     <div className="border-2 border-dashed border-gray-200 rounded-xl p-6 text-center bg-gray-50 hover:bg-gray-100 cursor-pointer transition">
-                       <span className="text-xl">📸</span>
-                       <p className="text-[10px] font-bold text-gray-400 mt-1 uppercase">Click to upload</p>
+                      <span className="text-xl">📸</span>
+                      <p className="text-[10px] font-bold text-gray-400 mt-1 uppercase">Click to upload</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-2 py-2">
                     <input type="checkbox" className="mt-1 w-4 h-4 accent-[#ff5722]" id="agree" />
                     <label htmlFor="agree" className="text-[10px] text-gray-500 font-medium leading-tight">
-                      I agree to Udyom's <Link to="/policies" className="text-[#ff5722] font-bold hover:underline">Seller Terms & Conditions</Link> regarding commissions and logistics.
+                      I agree to UDDOM's <Link to="/policies" className="text-[#ff5722] font-bold hover:underline">Seller Terms & Conditions</Link> regarding commissions and logistics.
                     </label>
                   </div>
                   <div className="flex gap-3 mt-4">
@@ -113,8 +113,8 @@ export default function SellerRegister() {
 
         {/* Sponsored Strip */}
         <div className="bg-orange-50 px-8 py-3 flex items-center justify-between border-t border-orange-100">
-           <p className="text-[9px] text-orange-800 font-bold uppercase italic">Special Offer: 0% Commission for the first 30 days!</p>
-           <span className="text-[8px] bg-white px-2 border rounded text-orange-300 font-bold">PARTNER PROMO</span>
+          <p className="text-[9px] text-orange-800 font-bold uppercase italic">Special Offer: 0% Commission for the first 30 days!</p>
+          <span className="text-[8px] bg-white px-2 border rounded text-orange-300 font-bold">PARTNER PROMO</span>
         </div>
       </div>
     </div>

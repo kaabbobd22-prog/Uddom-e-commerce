@@ -19,7 +19,7 @@ export default function BulkInquiry() {
           <p className="text-sm text-gray-600 mb-8">
             Your bulk request has been sent to verified sellers. You will receive quotes in your <strong>Bulk Inquiry</strong> dashboard shortly.
           </p>
-          <button 
+          <button
             onClick={() => setSubmitted(false)}
             className="w-full bg-gray-900 text-white py-3 rounded-lg font-bold hover:bg-black transition"
           >
@@ -42,7 +42,7 @@ export default function BulkInquiry() {
 
       <div className="container mx-auto px-4 -mt-8 md:-mt-12 max-w-4xl">
         <form onSubmit={handleSubmit} className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
-          
+
           <div className="p-6 md:p-10">
             <h2 className="text-lg md:text-xl font-bold text-gray-800 mb-6 flex items-center gap-2">
               <span className="bg-[#ff5722] text-white w-6 h-6 rounded-full flex items-center justify-center text-xs">!</span>
@@ -53,10 +53,10 @@ export default function BulkInquiry() {
               {/* Product Name */}
               <div className="col-span-full">
                 <label className="block text-xs font-bold text-gray-700 uppercase mb-2 tracking-wider">What product are you looking for? *</label>
-                <input 
+                <input
                   required
-                  type="text" 
-                  className="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#ff5722] bg-gray-50" 
+                  type="text"
+                  className="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#ff5722] bg-gray-50"
                   placeholder="e.g. 100% Cotton Polo T-shirts (GSM 180)"
                 />
               </div>
@@ -108,9 +108,9 @@ export default function BulkInquiry() {
               {/* Detailed Specs */}
               <div className="col-span-full">
                 <label className="block text-xs font-bold text-gray-700 uppercase mb-2 tracking-wider">Detailed Specifications & Requirements</label>
-                <textarea 
-                  rows="4" 
-                  className="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#ff5722] bg-gray-50" 
+                <textarea
+                  rows="4"
+                  className="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#ff5722] bg-gray-50"
                   placeholder="Mention color preferences, sizes, material quality, packaging needs, etc."
                 ></textarea>
               </div>
@@ -135,22 +135,22 @@ export default function BulkInquiry() {
             </div>
 
             <div className="mt-10">
-              <button 
-                type="submit" 
+              <button
+                type="submit"
                 className="w-full bg-[#ff5722] hover:bg-[#e64a19] text-white py-4 rounded-xl font-bold text-base md:text-lg transition shadow-lg flex items-center justify-center gap-2"
               >
                 🚀 Post Inquiry to Sellers
               </button>
               <p className="text-center text-[10px] md:text-xs text-gray-400 mt-4 italic">
-                * By submitting, your request will be visible to Udyom Verified Wholesalers only.
+                * By submitting, your request will be visible to UDDOM Verified Wholesalers only.
               </p>
             </div>
           </div>
 
           {/* Sponsored Bottom Bar */}
           <div className="bg-blue-50 p-4 border-t border-blue-100 flex items-center justify-between">
-             <p className="text-[10px] md:text-xs text-blue-700 font-medium">Need professional sourcing help? <button className="underline font-bold">Talk to a Sourcing Agent</button></p>
-             <span className="text-[8px] bg-white px-1 border border-blue-200 rounded text-blue-400 font-bold uppercase tracking-widest">Sponsored</span>
+            <p className="text-[10px] md:text-xs text-blue-700 font-medium">Need professional sourcing help? <button className="underline font-bold">Talk to a Sourcing Agent</button></p>
+            <span className="text-[8px] bg-white px-1 border border-blue-200 rounded text-blue-400 font-bold uppercase tracking-widest">Sponsored</span>
           </div>
 
         </form>

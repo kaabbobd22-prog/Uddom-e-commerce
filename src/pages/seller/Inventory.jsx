@@ -33,7 +33,7 @@ export default function Inventory() {
       </div>
 
       <div className="container mx-auto px-4 mt-8">
-        
+
         {/* 2. Inventory Stats */}
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
           {[
@@ -53,21 +53,20 @@ export default function Inventory() {
         <div className="bg-white rounded-t-2xl border border-gray-100 p-4 flex flex-col md:flex-row gap-4 justify-between items-center">
           <div className="flex gap-2 overflow-x-auto w-full md:w-auto scrollbar-hide">
             {['All', 'In Stock', 'Low Stock', 'Out of Stock'].map((filter) => (
-              <button 
+              <button
                 key={filter}
                 onClick={() => setActiveFilter(filter)}
-                className={`px-4 py-1.5 rounded-full text-[10px] md:text-xs font-bold transition whitespace-nowrap ${
-                  activeFilter === filter ? 'bg-gray-900 text-white' : 'bg-gray-100 text-gray-500 hover:bg-gray-200'
-                }`}
+                className={`px-4 py-1.5 rounded-full text-[10px] md:text-xs font-bold transition whitespace-nowrap ${activeFilter === filter ? 'bg-gray-900 text-white' : 'bg-gray-100 text-gray-500 hover:bg-gray-200'
+                  }`}
               >
                 {filter}
               </button>
             ))}
           </div>
           <div className="relative w-full md:w-64">
-            <input 
-              type="text" 
-              placeholder="Search SKU or Name..." 
+            <input
+              type="text"
+              placeholder="Search SKU or Name..."
               className="w-full pl-8 pr-4 py-2 border border-gray-200 rounded-lg text-xs focus:outline-none focus:border-[#ff5722]"
             />
             <span className="absolute left-2.5 top-1/2 -translate-y-1/2 opacity-30 text-xs">🔍</span>
@@ -109,10 +108,9 @@ export default function Inventory() {
                     </td>
                     <td className="py-4 px-6 text-xs font-bold text-gray-800">৳{item.price}</td>
                     <td className="py-4 px-6">
-                      <span className={`text-[9px] font-black px-2 py-0.5 rounded uppercase tracking-tighter ${
-                        item.status === 'In Stock' ? 'bg-green-100 text-green-700' :
-                        item.status === 'Low Stock' ? 'bg-orange-100 text-orange-700' : 'bg-red-100 text-red-700'
-                      }`}>
+                      <span className={`text-[9px] font-black px-2 py-0.5 rounded uppercase tracking-tighter ${item.status === 'In Stock' ? 'bg-green-100 text-green-700' :
+                          item.status === 'Low Stock' ? 'bg-orange-100 text-orange-700' : 'bg-red-100 text-red-700'
+                        }`}>
                         {item.status}
                       </span>
                     </td>
@@ -130,7 +128,7 @@ export default function Inventory() {
         <div className="mt-8 bg-blue-600 rounded-2xl p-6 md:p-8 text-white relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="relative z-10">
             <h2 className="text-lg md:text-xl font-bold mb-2 italic tracking-tight">Need Warehouse Support? 🏭</h2>
-            <p className="text-xs opacity-90 max-w-md">Let Udyom handle your fulfillment. Join our 'Smart Warehouse' program to store and ship items faster.</p>
+            <p className="text-xs opacity-90 max-w-md">Let UDDOM handle your fulfillment. Join our 'Smart Warehouse' program to store and ship items faster.</p>
           </div>
           <button className="relative z-10 bg-white text-blue-600 px-6 py-2 rounded-lg font-bold text-xs hover:shadow-xl transition">
             Learn More

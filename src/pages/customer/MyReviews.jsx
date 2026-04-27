@@ -25,16 +25,16 @@ export default function MyReviews() {
       </div>
 
       <div className="container mx-auto px-4 mt-6 max-w-4xl">
-        
+
         {/* 2. Tab Navigation */}
         <div className="flex gap-8 border-b border-gray-200 mb-6">
-          <button 
+          <button
             onClick={() => setActiveTab('Pending')}
             className={`pb-2 text-xs md:text-sm font-bold transition ${activeTab === 'Pending' ? 'text-[#ff5722] border-b-2 border-[#ff5722]' : 'text-gray-400'}`}
           >
             To Review ({pendingReviews.length})
           </button>
-          <button 
+          <button
             onClick={() => setActiveTab('Reviewed')}
             className={`pb-2 text-xs md:text-sm font-bold transition ${activeTab === 'Reviewed' ? 'text-[#ff5722] border-b-2 border-[#ff5722]' : 'text-gray-400'}`}
           >
@@ -76,8 +76,8 @@ export default function MyReviews() {
                   </div>
                 </div>
                 <div className="bg-gray-50 p-3 rounded-lg border border-gray-100">
-                   <p className="text-xs md:text-sm text-gray-600 italic">"{item.comment}"</p>
-                   <p className="text-[9px] text-gray-400 mt-2 text-right">Reviewed on {item.date}</p>
+                  <p className="text-xs md:text-sm text-gray-600 italic">"{item.comment}"</p>
+                  <p className="text-[9px] text-gray-400 mt-2 text-right">Reviewed on {item.date}</p>
                 </div>
               </div>
             ))
@@ -86,13 +86,13 @@ export default function MyReviews() {
 
         {/* 4. Sponsored Ad Slot */}
         <div className="mt-10 relative w-full h-20 md:h-28 rounded-xl overflow-hidden shadow-sm border border-gray-200">
-          <img 
-            src="https://placehold.co/1200x200/f8fafc/64748b?text=Top+Reviewer+Rewards:+Get+Free+Shipping+on+Your+Next+Order" 
-            className="w-full h-full object-cover opacity-50" 
+          <img
+            src="https://placehold.co/1200x200/f8fafc/64748b?text=Top+Reviewer+Rewards:+Get+Free+Shipping+on+Your+Next+Order"
+            className="w-full h-full object-cover opacity-50"
             alt="Review Promo"
           />
           <div className="absolute inset-0 flex items-center justify-center text-center p-4">
-             <p className="text-[10px] md:text-sm font-bold text-gray-700">Write 5-star reviews with photos to win "Udyom Elite" badges! <button className="underline text-[#ff5722]">Learn More</button></p>
+            <p className="text-[10px] md:text-sm font-bold text-gray-700">Write 5-star reviews with photos to win "UDDOM Elite" badges! <button className="underline text-[#ff5722]">Learn More</button></p>
           </div>
           <div className="absolute top-1 right-1 text-[7px] md:text-[9px] text-gray-300">Sponsored</div>
         </div>

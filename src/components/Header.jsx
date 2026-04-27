@@ -27,7 +27,7 @@ export default function Header() {
         ],
         support: [
             { name: 'Help Centre', path: '/help' },
-            { name: 'About Udyom', path: '/about' },
+            { name: 'About UDDOM', path: '/about' },
             { name: 'Contact Us', path: '/contact' },
             { name: 'Policies', path: '/policies' },
         ]
@@ -179,7 +179,7 @@ export default function Header() {
                                 <div className="w-10 h-10 bg-[#ff5722] rounded-full flex items-center justify-center font-bold text-xl">U</div>
                                 <div>
                                     <p className="text-xs text-gray-400 font-bold uppercase tracking-widest leading-none">Welcome to</p>
-                                    <p className="text-xl font-black mt-1">UDYOM</p>
+                                    <p className="text-xl font-black mt-1">UDDOM</p>
                                 </div>
                             </div>
                             <button onClick={() => setIsMenuOpen(false)} className="text-2xl text-gray-400">✕</button>
@@ -208,7 +208,7 @@ export default function Header() {
 
                             {/* Shop Sections */}
                             <div>
-                                <p className="text-[10px] font-black text-gray-400 uppercase tracking-[0.2em] mb-4">Shop Udyom</p>
+                                <p className="text-[10px] font-black text-gray-400 uppercase tracking-[0.2em] mb-4">Shop UDDOM</p>
                                 <div className="grid grid-cols-1 gap-4">
                                     {navigationLinks.shopping.map((link, idx) => (
                                         <Link key={idx} to={link.path} onClick={() => setIsMenuOpen(false)} className="flex items-center justify-between text-sm font-bold text-gray-700 hover:text-[#ff5722]">
@@ -246,7 +246,7 @@ export default function Header() {
 
                         {/* Drawer Footer */}
                         <div className="p-6 bg-orange-50 border-t border-orange-100">
-                            <p className="text-xs font-bold text-orange-800">Become an Udyom Seller</p>
+                            <p className="text-xs font-bold text-orange-800">Become an UDDOM Seller</p>
                             <p className="text-[10px] text-orange-600 mt-1 mb-4">Open your store and reach millions of buyers nationwide.</p>
                             <Link to="/seller/register" onClick={() => setIsMenuOpen(false)} className="block w-full text-center bg-gray-900 text-white py-2.5 rounded-lg font-bold text-xs">Open My Store</Link>
                         </div>

@@ -19,39 +19,39 @@ export default function MyWallet() {
       <div className="bg-gray-900 text-white pt-10 pb-20 px-4">
         <div className="container mx-auto max-w-4xl">
           <div className="flex justify-between items-center mb-8">
-            <h1 className="text-xl md:text-2xl font-bold">Udyom Pay Wallet</h1>
+            <h1 className="text-xl md:text-2xl font-bold">UDDOM Pay Wallet</h1>
             <span className="bg-green-500/20 text-green-400 text-[10px] md:text-xs font-bold px-3 py-1 rounded-full border border-green-500/30 uppercase tracking-widest">
               ● {wallet.status}
             </span>
           </div>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {/* Primary Balance */}
             <div className="bg-gradient-to-br from-[#ff5722] to-[#e64a19] rounded-2xl p-6 shadow-xl relative overflow-hidden">
-               <p className="text-xs md:text-sm font-medium opacity-80 mb-1">Available Balance</p>
-               <h2 className="text-3xl md:text-5xl font-black">৳{wallet.balance.toLocaleString()}</h2>
-               <div className="mt-6 flex gap-3">
-                  <button className="bg-white text-gray-900 px-4 py-2 rounded-lg text-xs font-bold shadow-sm hover:bg-gray-100 transition">Add Money</button>
-                  <button className="bg-black/20 text-white border border-white/30 px-4 py-2 rounded-lg text-xs font-bold hover:bg-black/40 transition">Withdraw</button>
-               </div>
-               {/* Decorative Element */}
-               <div className="absolute top-0 right-0 w-24 h-24 bg-white/10 rounded-full -mr-10 -mt-10"></div>
+              <p className="text-xs md:text-sm font-medium opacity-80 mb-1">Available Balance</p>
+              <h2 className="text-3xl md:text-5xl font-black">৳{wallet.balance.toLocaleString()}</h2>
+              <div className="mt-6 flex gap-3">
+                <button className="bg-white text-gray-900 px-4 py-2 rounded-lg text-xs font-bold shadow-sm hover:bg-gray-100 transition">Add Money</button>
+                <button className="bg-black/20 text-white border border-white/30 px-4 py-2 rounded-lg text-xs font-bold hover:bg-black/40 transition">Withdraw</button>
+              </div>
+              {/* Decorative Element */}
+              <div className="absolute top-0 right-0 w-24 h-24 bg-white/10 rounded-full -mr-10 -mt-10"></div>
             </div>
 
             {/* Reward Points */}
             <div className="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-6 flex flex-col justify-between">
-               <div>
-                  <p className="text-xs md:text-sm font-medium opacity-80 mb-1">Udyom Points 💎</p>
-                  <h2 className="text-2xl md:text-4xl font-bold">{wallet.points.toLocaleString()}</h2>
-               </div>
-               <p className="text-[10px] md:text-xs opacity-60 mt-4">100 Points = ৳10. Redeemable on next checkout.</p>
+              <div>
+                <p className="text-xs md:text-sm font-medium opacity-80 mb-1">UDDOM Points 💎</p>
+                <h2 className="text-2xl md:text-4xl font-bold">{wallet.points.toLocaleString()}</h2>
+              </div>
+              <p className="text-[10px] md:text-xs opacity-60 mt-4">100 Points = ৳10. Redeemable on next checkout.</p>
             </div>
           </div>
         </div>
       </div>
 
       <div className="container mx-auto px-4 -mt-10 relative z-10 max-w-4xl">
-        
+
         {/* 2. Fast Actions */}
         <div className="grid grid-cols-3 gap-2 md:gap-4 mb-8">
           {[
@@ -98,16 +98,16 @@ export default function MyWallet() {
 
         {/* 4. Sponsored Ad Banner */}
         <div className="mt-8 relative w-full h-16 md:h-24 rounded-xl overflow-hidden shadow-sm border border-orange-100 bg-orange-50">
-           <img 
-             src="https://placehold.co/1200x200/fff7ed/ea580c?text=Upgrade+to+Udyom+Business+Wallet+for+৳50,000+Limit" 
-             className="w-full h-full object-cover opacity-50" 
-             alt="Wallet Ad"
-           />
-           <div className="absolute inset-0 flex items-center justify-between px-6">
-              <p className="text-[10px] md:text-sm font-bold text-orange-900">Need higher transaction limits for B2B?</p>
-              <button className="bg-[#ea580c] text-white px-4 py-1.5 rounded-lg text-[9px] md:text-xs font-bold shadow-md">Apply Now</button>
-           </div>
-           <div className="absolute top-1 right-1 text-[7px] md:text-[9px] text-orange-300">Sponsored</div>
+          <img
+            src="https://placehold.co/1200x200/fff7ed/ea580c?text=Upgrade+to+UDDOM+Business+Wallet+for+৳50,000+Limit"
+            className="w-full h-full object-cover opacity-50"
+            alt="Wallet Ad"
+          />
+          <div className="absolute inset-0 flex items-center justify-between px-6">
+            <p className="text-[10px] md:text-sm font-bold text-orange-900">Need higher transaction limits for B2B?</p>
+            <button className="bg-[#ea580c] text-white px-4 py-1.5 rounded-lg text-[9px] md:text-xs font-bold shadow-md">Apply Now</button>
+          </div>
+          <div className="absolute top-1 right-1 text-[7px] md:text-[9px] text-orange-300">Sponsored</div>
         </div>
 
       </div>

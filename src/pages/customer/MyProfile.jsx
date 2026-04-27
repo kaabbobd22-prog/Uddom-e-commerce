@@ -16,12 +16,12 @@ export default function MyProfile() {
     <div className="bg-gray-50 min-h-screen pb-16">
       {/* 1. Profile Header / Cover */}
       <div className="bg-gray-900 h-32 md:h-48 relative">
-        <div className="absolute inset-0 opacity-20 bg-[url('https://placehold.co/1920x400/000000/ffffff?text=Udyom+Member')] bg-cover"></div>
+        <div className="absolute inset-0 opacity-20 bg-[url('https://placehold.co/1920x400/000000/ffffff?text=UDDOM+Member')] bg-cover"></div>
       </div>
 
       <div className="container mx-auto px-4 -mt-12 md:-mt-16 relative z-10 max-w-5xl">
         <div className="flex flex-col lg:flex-row gap-6">
-          
+
           {/* 2. Left Column: Personal Info Card */}
           <div className="w-full lg:w-1/3">
             <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 text-center">
@@ -36,7 +36,7 @@ export default function MyProfile() {
                 👑 {user.tier}
               </div>
               <p className="text-xs text-gray-500 mt-2 italic">Member since {user.joined}</p>
-              
+
               <div className="mt-8 pt-6 border-t border-gray-50 flex justify-around">
                 <div>
                   <p className="text-lg font-bold text-gray-800">12</p>
@@ -56,7 +56,7 @@ export default function MyProfile() {
 
           {/* 3. Right Column: Settings & Details */}
           <div className="w-full lg:w-2/3 space-y-6">
-            
+
             {/* Account Details Form */}
             <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 md:p-8">
               <div className="flex justify-between items-center mb-6">
@@ -90,10 +90,10 @@ export default function MyProfile() {
                 <div className="w-10 h-10 bg-orange-50 rounded-full flex items-center justify-center text-xl">💳</div>
                 <div>
                   <h4 className="text-sm font-bold text-gray-800">Saved Payments</h4>
-                  <p className="text-[10px] text-gray-400">bKash, Cards, Udyom Pay</p>
+                  <p className="text-[10px] text-gray-400">bKash, Cards, UDDOM Pay</p>
                 </div>
               </div>
-              
+
               <div className="bg-white p-4 md:p-6 rounded-2xl shadow-sm border border-gray-100 hover:border-[#ff5722]/30 transition cursor-pointer flex items-center gap-4">
                 <div className="w-10 h-10 bg-blue-50 rounded-full flex items-center justify-center text-xl">🛡️</div>
                 <div>
@@ -105,17 +105,17 @@ export default function MyProfile() {
 
             {/* Sponsored "Upgrade" Section */}
             <div className="bg-gradient-to-r from-gray-900 to-[#1e293b] rounded-2xl p-6 md:p-8 text-white relative overflow-hidden">
-               <div className="relative z-10">
-                 <div className="flex justify-between items-start mb-4">
-                    <span className="bg-[#ff5722] px-2 py-0.5 rounded text-[8px] font-bold uppercase">Sponsored</span>
-                 </div>
-                 <h3 className="text-lg md:text-xl font-bold">Switch to Business Account</h3>
-                 <p className="text-xs text-gray-400 mt-1 mb-6 max-w-sm">Planning to source in bulk? Unlock Trade-In Bangladesh (TIB) verified status and B2B pricing today.</p>
-                 <button className="bg-white text-gray-900 px-6 py-2 rounded-lg font-bold text-xs hover:bg-gray-100 transition">
-                   Apply as Wholesaler
-                 </button>
-               </div>
-               <div className="absolute top-0 right-0 w-40 h-full opacity-10 bg-[url('https://placehold.co/200x200/ffffff/000000?text=B2B')] bg-cover"></div>
+              <div className="relative z-10">
+                <div className="flex justify-between items-start mb-4">
+                  <span className="bg-[#ff5722] px-2 py-0.5 rounded text-[8px] font-bold uppercase">Sponsored</span>
+                </div>
+                <h3 className="text-lg md:text-xl font-bold">Switch to Business Account</h3>
+                <p className="text-xs text-gray-400 mt-1 mb-6 max-w-sm">Planning to source in bulk? Unlock Trade-In Bangladesh (TIB) verified status and B2B pricing today.</p>
+                <button className="bg-white text-gray-900 px-6 py-2 rounded-lg font-bold text-xs hover:bg-gray-100 transition">
+                  Apply as Wholesaler
+                </button>
+              </div>
+              <div className="absolute top-0 right-0 w-40 h-full opacity-10 bg-[url('https://placehold.co/200x200/ffffff/000000?text=B2B')] bg-cover"></div>
             </div>
 
           </div>

@@ -33,16 +33,15 @@ export default function OrderManagement() {
       </div>
 
       <div className="container mx-auto px-4 mt-8">
-        
+
         {/* 2. Order Status Tabs */}
         <div className="flex gap-4 md:gap-8 border-b border-gray-200 mb-6 overflow-x-auto scrollbar-hide">
           {['All', 'Pending', 'Processing', 'Shipped', 'Delivered'].map((tab) => (
-            <button 
+            <button
               key={tab}
               onClick={() => setActiveTab(tab)}
-              className={`pb-3 text-xs md:text-sm font-bold transition whitespace-nowrap border-b-2 ${
-                activeTab === tab ? 'text-[#ff5722] border-[#ff5722]' : 'text-gray-400 border-transparent'
-              }`}
+              className={`pb-3 text-xs md:text-sm font-bold transition whitespace-nowrap border-b-2 ${activeTab === tab ? 'text-[#ff5722] border-[#ff5722]' : 'text-gray-400 border-transparent'
+                }`}
             >
               {tab}
             </button>
@@ -74,9 +73,8 @@ export default function OrderManagement() {
                       <p className="text-xs md:text-sm font-medium text-gray-700">{order.customer}</p>
                     </td>
                     <td className="py-4 px-6">
-                      <span className={`text-[9px] font-bold px-2 py-0.5 rounded uppercase ${
-                        order.type === 'Wholesale' ? 'bg-blue-50 text-blue-600 border border-blue-100' : 'bg-gray-100 text-gray-600'
-                      }`}>
+                      <span className={`text-[9px] font-bold px-2 py-0.5 rounded uppercase ${order.type === 'Wholesale' ? 'bg-blue-50 text-blue-600 border border-blue-100' : 'bg-gray-100 text-gray-600'
+                        }`}>
                         {order.type}
                       </span>
                     </td>
@@ -85,11 +83,10 @@ export default function OrderManagement() {
                       <p className="text-[10px] text-gray-400">{order.items} Items</p>
                     </td>
                     <td className="py-4 px-6">
-                      <span className={`text-[9px] md:text-[10px] font-bold px-2 py-1 rounded-md ${
-                        order.status === 'Pending' ? 'bg-orange-100 text-orange-700' :
-                        order.status === 'Shipped' ? 'bg-blue-100 text-blue-700' :
-                        order.status === 'Delivered' ? 'bg-green-100 text-green-700' : 'bg-gray-100 text-gray-700'
-                      }`}>
+                      <span className={`text-[9px] md:text-[10px] font-bold px-2 py-1 rounded-md ${order.status === 'Pending' ? 'bg-orange-100 text-orange-700' :
+                          order.status === 'Shipped' ? 'bg-blue-100 text-blue-700' :
+                            order.status === 'Delivered' ? 'bg-green-100 text-green-700' : 'bg-gray-100 text-gray-700'
+                        }`}>
                         {order.status}
                       </span>
                     </td>
@@ -108,15 +105,15 @@ export default function OrderManagement() {
 
         {/* 4. Logistic Partners (Sponsored/Ad Section) */}
         <div className="mt-8 bg-white p-6 rounded-2xl border border-gray-100 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6">
-           <div className="flex items-center gap-4">
-              <div className="w-12 h-12 bg-orange-50 rounded-full flex items-center justify-center text-xl">🚛</div>
-              <div>
-                <h3 className="text-sm md:text-base font-bold text-gray-800">Udyom Express Delivery</h3>
-                <p className="text-xs text-gray-500">Enable faster shipping and lower returns with our verified logistics.</p>
-              </div>
-           </div>
-           <button className="w-full md:w-auto bg-[#ff5722] text-white px-8 py-2.5 rounded-lg font-bold text-xs shadow-md">Activate Now</button>
-           <div className="hidden md:block absolute top-2 right-2 text-[7px] text-gray-300 font-bold tracking-widest">PARTNER AD</div>
+          <div className="flex items-center gap-4">
+            <div className="w-12 h-12 bg-orange-50 rounded-full flex items-center justify-center text-xl">🚛</div>
+            <div>
+              <h3 className="text-sm md:text-base font-bold text-gray-800">UDDOM Express Delivery</h3>
+              <p className="text-xs text-gray-500">Enable faster shipping and lower returns with our verified logistics.</p>
+            </div>
+          </div>
+          <button className="w-full md:w-auto bg-[#ff5722] text-white px-8 py-2.5 rounded-lg font-bold text-xs shadow-md">Activate Now</button>
+          <div className="hidden md:block absolute top-2 right-2 text-[7px] text-gray-300 font-bold tracking-widest">PARTNER AD</div>
         </div>
 
       </div>

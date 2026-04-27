@@ -27,12 +27,11 @@ export default function SellerReport() {
           </div>
           <div className="flex gap-2 bg-gray-100 p-1 rounded-xl">
             {['7D', '30D', '3M', '1Y'].map((range) => (
-              <button 
+              <button
                 key={range}
                 onClick={() => setDateRange(range)}
-                className={`px-4 py-2 text-[10px] md:text-xs font-black rounded-lg transition ${
-                  dateRange.includes(range) ? 'bg-white text-[#ff5722] shadow-sm' : 'text-gray-400'
-                }`}
+                className={`px-4 py-2 text-[10px] md:text-xs font-black rounded-lg transition ${dateRange.includes(range) ? 'bg-white text-[#ff5722] shadow-sm' : 'text-gray-400'
+                  }`}
               >
                 {range}
               </button>
@@ -42,7 +41,7 @@ export default function SellerReport() {
       </div>
 
       <div className="container mx-auto px-4 mt-8">
-        
+
         {/* 2. Key Performance Indicators (KPIs) */}
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
           {reportStats.map((stat, idx) => (
@@ -67,14 +66,14 @@ export default function SellerReport() {
               <button className="text-[10px] font-bold text-[#ff5722] border border-orange-100 px-3 py-1 rounded-full hover:bg-orange-50 transition">Export PDF</button>
             </div>
             <div className="h-64 md:h-80 bg-gray-50 rounded-2xl flex flex-col items-center justify-center border-2 border-dashed border-gray-100 relative overflow-hidden group">
-               {/* Visual Hint for Graph */}
-               <div className="absolute inset-x-10 bottom-10 h-1/2 flex items-end justify-between gap-2 opacity-20">
-                  {Array.from({ length: 12 }).map((_, i) => (
-                    <div key={i} className="bg-[#ff5722] w-full" style={{ height: `${Math.random() * 100}%` }}></div>
-                  ))}
-               </div>
-               <p className="text-gray-400 text-xs font-bold italic z-10">Sales Analytics Visualization Area</p>
-               <p className="text-[10px] text-gray-300 mt-2 z-10">Integrate with Chart.js or Recharts</p>
+              {/* Visual Hint for Graph */}
+              <div className="absolute inset-x-10 bottom-10 h-1/2 flex items-end justify-between gap-2 opacity-20">
+                {Array.from({ length: 12 }).map((_, i) => (
+                  <div key={i} className="bg-[#ff5722] w-full" style={{ height: `${Math.random() * 100}%` }}></div>
+                ))}
+              </div>
+              <p className="text-gray-400 text-xs font-bold italic z-10">Sales Analytics Visualization Area</p>
+              <p className="text-[10px] text-gray-300 mt-2 z-10">Integrate with Chart.js or Recharts</p>
             </div>
           </div>
 
@@ -111,16 +110,16 @@ export default function SellerReport() {
 
         {/* 5. Sponsored Growth Tools */}
         <div className="mt-8 bg-gray-900 rounded-3xl p-6 md:p-10 text-white relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-8">
-           <div className="relative z-10 text-center md:text-left">
-              <h2 className="text-xl md:text-3xl font-black mb-2 uppercase tracking-tighter italic">Ready to Scale? 🚀</h2>
-              <p className="text-xs md:text-sm opacity-60 max-w-md">Get exclusive access to Udyom's 'Power Seller' insights and personal business consultant.</p>
-           </div>
-           <button className="relative z-10 bg-[#ff5722] text-white px-10 py-4 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-[#e64a19] shadow-xl transition">
-              Upgrade to Premium
-           </button>
-           {/* Decorative UI element */}
-           <div className="absolute -right-10 -bottom-10 w-40 h-40 bg-[#ff5722]/20 rounded-full blur-[50px]"></div>
-           <div className="absolute top-2 right-4 text-[7px] bg-white/10 px-2 py-0.5 rounded uppercase font-bold tracking-widest">Sponsored Opportunity</div>
+          <div className="relative z-10 text-center md:text-left">
+            <h2 className="text-xl md:text-3xl font-black mb-2 uppercase tracking-tighter italic">Ready to Scale? 🚀</h2>
+            <p className="text-xs md:text-sm opacity-60 max-w-md">Get exclusive access to UDDOM's 'Power Seller' insights and personal business consultant.</p>
+          </div>
+          <button className="relative z-10 bg-[#ff5722] text-white px-10 py-4 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-[#e64a19] shadow-xl transition">
+            Upgrade to Premium
+          </button>
+          {/* Decorative UI element */}
+          <div className="absolute -right-10 -bottom-10 w-40 h-40 bg-[#ff5722]/20 rounded-full blur-[50px]"></div>
+          <div className="absolute top-2 right-4 text-[7px] bg-white/10 px-2 py-0.5 rounded uppercase font-bold tracking-widest">Sponsored Opportunity</div>
         </div>
       </div>
     </div>
